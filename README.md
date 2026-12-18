@@ -1,5 +1,7 @@
 # Balatro Pocket Edition
 
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE-MIT)
+
 An unofficial Game Boy homebrew inspired by Balatro. Each run spans three antes and nine blinds, with three distinct bosses drawn from a pool of eight. There are twelve starting decks, twenty-four upgradeable jokers, and eight card stamps. The ROM uses color on Game Boy Color and ModRetro Chromatic.
 
 ## Playing a run
